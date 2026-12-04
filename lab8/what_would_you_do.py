@@ -23,8 +23,36 @@ scenarios = [
         "best": 2,
         "why": "Answering back usually makes it worse. Blocking stops the messages, and a report lets the game remove the account.",
     },
-    # YOUR CODE: add three scenarios for your grade band here.
-    # Copy one whole scenario above, from { to }, including the comma after }.
+    {
+        "situation": "A classmate posts a video about their mental health, and a few people in the comments are mocking them. You notice others liking the mean comments.",
+        "choices": [
+            "Scroll past it; it's not your problem and commenting could make you a target too.",
+            "Leave a supportive comment, report the harmful ones, and check in with the classmate privately.",
+            " Argue with the trolls in the comments until they stop."
+         ],
+        "best": 2,
+        "why": "Being a good digital citizen means using your voice to make the internet kinder, not just avoiding harm."
+    },
+    {
+        "situation": "A friend forwards you a screenshot of an unflattering photo of another classmate and dares you to post it in the class group chat for laughs.",
+         "choices": [
+            "Post it; everyone will find it funny and it's already circulating.",
+            "Delete it and tell your friend it's not okay to share, and privately check if the classmate knows.",
+            "Forward it to a few close friends only, not the whole class."
+        ],
+        "best": 2,
+        "why": "Sharing embarrassing images without consent is cyberbullying and can have serious consequences for the person targeted, including at school and legally."
+    },
+    {
+        "situation": "You get a DM from someone claiming to be a classmate, asking for a photo of your student ID to 'confirm you're really you' for a group chat.",
+        "choices": [
+            "Send a photo of the ID with part of it covered.",
+            "Refuse, verify with the classmate in person or through their known account, and report the account.",
+            "Send it; it's just a school ID, not a credit card."
+        ],
+        "best": 2,
+        "why": "Student IDs reveal your full name, school, and ID number, which scammers use for impersonation and phishing."
+    }
 ]
 
 
