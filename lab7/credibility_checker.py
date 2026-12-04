@@ -37,7 +37,8 @@ def ask_score(criterion, question):
 def total_score(scores):
     """Add up the five scores in the scores dictionary and return the total (0 to 10)."""
     total = 0
-    # YOUR CODE: loop over the scores dictionary and add each score to total.
+    for score in scores.values():
+        total = total + score
     return total
 
 
@@ -47,10 +48,12 @@ def rate(scores, total):
     # confirm, makes a weak source however well the page does on the rest.
     if scores["Authority"] == 0 or scores["Accuracy"] == 0:
         return "Weak source"
-    # YOUR CODE: finish the rules with elif and else.
-    #   9 or 10 points: "Strong source"
-    #   6, 7, or 8 points: "Use with care"
-    #   5 points or fewer: "Weak source"
+    elif total >= 9:
+        return "Strong source"
+    elif total >= 6:
+        return "Use with care"
+    else:
+        return "Weak source"
     return "Not rated yet"
 
 
@@ -86,8 +89,7 @@ results = [
     check(rate(edge, 6), "Use with care"),
     check(rate(weak, 4), "Weak source"),
     check(rate(anonymous, 8), "Weak source"),
-    # YOUR CODE: add one test of your own here, inside the brackets.
-]
+    check(rate({"Currency": 2, "Relevance": 2, "Authority": 2, "Accuracy": 2, "Purpose": 1}, 9), "Strong source"),]
 
 print()
 if False in results:
